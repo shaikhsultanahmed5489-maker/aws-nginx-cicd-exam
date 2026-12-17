@@ -10,9 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Step 1: Checkout Repository
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      # Step 2: Upload Files to EC2
       - name: Upload Files to EC2
         uses: easingthemes/ssh-deploy@main
         env:
@@ -21,6 +23,7 @@ jobs:
           REMOTE_USER: ${{ secrets.USERNAME }}
           TARGET: ${{ secrets.TARGET_DIR }}
 
+      # Step 3: Execute Commands on EC2
       - name: Execute Commands on EC2
         uses: appleboy/ssh-action@v1.0.3
         with:
@@ -30,8 +33,11 @@ jobs:
           script: |
             sudo apt update
             sudo apt install nginx -y
+
             sudo systemctl enable nginx
             sudo systemctl start nginx
+
             sudo rm -rf /var/www/html/*
             sudo cp -r /home/ubuntu/website/* /var/www/html/
+
             sudo systemctl restart nginx
