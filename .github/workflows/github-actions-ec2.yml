@@ -1,5 +1,6 @@
 name: Deploy Website to EC2 (Nginx)
 
+
 on:
   push:
     branches:
