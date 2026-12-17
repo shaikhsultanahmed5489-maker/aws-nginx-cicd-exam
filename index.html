@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sultan Ahmed Shaikh · Aspiring DevOps Engineer</title>
+<meta name="description" content="Portfolio of Sultan Ahmed Shaikh, MSc IT student and aspiring DevOps Engineer specializing in Docker, Kubernetes, CI/CD and Cloud Computing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Background pipeline grid ===== -->
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- ===== Navigation ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo"><span class="logo-bracket">&lt;</span>Sultan<span class="logo-bracket">/&gt;</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">about</a></li>
+      <li><a href="#skills" class="nav-link">skills</a></li>
+      <li><a href="#projects" class="nav-link">projects</a></li>
+      <li><a href="#journey" class="nav-link">journey</a></li>
+      <li><a href="#education" class="nav-link">education</a></li>
+      <li><a href="#contact" class="nav-link nav-cta">contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-content reveal">
+      <p class="eyebrow">$ whoami</p>
+      <h1 class="hero-title">Sultan Ahmed Shaikh</h1>
+      <p class="hero-role">
+        <span class="typed-text" id="typedRole"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-intro">MSc IT student passionate about DevOps, Cloud Computing, Docker, Kubernetes and CI/CD.</p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <div class="hero-stack" aria-label="Core stack">
+        <span>Linux</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>AWS</span><span>Terraform</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="terminal-card">
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <span class="terminal-title">deploy.sh</span>
+        </div>
+        <pre class="terminal-body"><code><span class="ln"><span class="tok-comment"># building infrastructure...</span></span>
+<span class="ln"><span class="tok-cmd">$</span> docker build -t app:latest .</span>
+<span class="ln"><span class="tok-ok">✔</span> image built successfully</span>
+<span class="ln"><span class="tok-cmd">$</span> kubectl apply -f deployment.yaml</span>
+<span class="ln"><span class="tok-ok">✔</span> deployment.apps/app configured</span>
+<span class="ln"><span class="tok-cmd">$</span> terraform apply -auto-approve</span>
+<span class="ln"><span class="tok-ok">✔</span> infrastructure up to date</span>
+<span class="ln"><span class="tok-cmd">$</span> git push origin main</span>
+<span class="ln"><span class="tok-ok">✔</span> pipeline triggered on Jenkins</span>
+<span class="ln blink-caret"><span class="tok-cmd">$</span> <span class="caret-block">&nbsp;</span></span></code></pre>
+      </div>
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<main>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow reveal">01 — about</p>
+      <h2 class="section-title reveal">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm an <strong>MSc IT student</strong> building a solid foundation in software engineering while
+            steadily specializing in <strong>DevOps and Cloud Computing</strong>. What draws me to this field
+            is the discipline of turning fragile, manual releases into repeatable, automated pipelines.
+          </p>
+          <p>
+            I spend most of my time experimenting with <strong>containerization</strong>, wiring up
+            <strong> CI/CD pipelines</strong>, and provisioning <strong>cloud infrastructure</strong> —
+            treating servers as code instead of pets. Every project I build is a chance to practice
+            automating deployment from the first commit to production.
+          </p>
+          <p>
+            I'm currently focused on deepening my knowledge of <strong>Kubernetes</strong> orchestration and
+            <strong> Infrastructure as Code</strong> with Terraform, while continuing to sharpen the
+            fundamentals: Linux, scripting, and version control.
+          </p>
+        </div>
+
+        <div class="about-cards reveal">
+          <div class="glass-card about-card">
+            <span class="about-icon">⚙</span>
+            <h3>Automation</h3>
+            <p>Scripting repeatable workflows so deployments never depend on memory.</p>
+          </div>
+          <div class="glass-card about-card">
+            <span class="about-icon">📦</span>
+            <h3>Containerization</h3>
+            <p>Packaging applications with Docker for consistent environments everywhere.</p>
+          </div>
+          <div class="glass-card about-card">
+            <span class="about-icon">☁</span>
+            <h3>Cloud Computing</h3>
+            <p>Provisioning and managing infrastructure on AWS with an IaC mindset.</p>
+          </div>
+          <div class="glass-card about-card">
+            <span class="about-icon">🔁</span>
+            <h3>CI/CD</h3>
+            <p>Building pipelines that ship code from commit to production safely.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow reveal">02 — toolkit</p>
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-sub reveal">Tools and technologies I use to build, ship and run software.</p>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow reveal">03 — selected work</p>
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-sub reveal">Hands-on projects where I applied DevOps practices end to end.</p>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DevOps Journey ===== -->
+  <section class="section section-alt" id="journey">
+    <div class="section-inner">
+      <p class="eyebrow reveal">04 — pipeline</p>
+      <h2 class="section-title reveal">DevOps Journey</h2>
+      <p class="section-sub reveal">My learning path, laid out the way a deployment pipeline runs: stage by stage.</p>
+
+      <div class="pipeline" id="pipeline">
+        <!-- populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education ===== -->
+  <section class="section" id="education">
+    <div class="section-inner">
+      <p class="eyebrow reveal">05 — education</p>
+      <h2 class="section-title reveal">Education</h2>
+
+      <div class="glass-card education-card reveal">
+        <div class="education-mark">🎓</div>
+        <div>
+          <h3>Master of Science in Information Technology (MSc IT)</h3>
+          <p class="education-org">Gujarat University</p>
+          <p class="education-desc">Building a strong foundation in software systems, networks and cloud
+            technologies, with a focus on applying DevOps practices to real-world deployments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow reveal">06 — contact</p>
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <p class="section-sub reveal">Open to internships, entry-level DevOps roles, and collaboration on cloud/automation projects.</p>
+
+      <div class="contact-grid">
+        <div class="contact-links reveal">
+          <a href="mailto:sultan.ahmed.shaikh@example.com" class="contact-item">
+            <span class="contact-icon">✉</span>
+            <span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">sultan.ahmed.shaikh@example.com</span>
+            </span>
+          </a>
+          <a href="https://linkedin.com/in/sultan-ahmed-shaikh" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">in</span>
+            <span>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/sultan-ahmed-shaikh</span>
+            </span>
+          </a>
+          <a href="https://github.com/sultanahmedshaikh" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">&lt;/&gt;</span>
+            <span>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/sultanahmedshaikh</span>
+            </span>
+          </a>
+        </div>
+
+        <form class="glass-card contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Sultan Ahmed Shaikh</p>
+    <div class="footer-icons">
+      <a href="https://github.com/sultanahmedshaikh" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.28 5.69.42.36.78 1.07.78 2.16 0 1.56-.02 2.82-.02 3.2 0 .32.21.67.8.56A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+      <a href="https://linkedin.com/in/sultan-ahmed-shaikh" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.15 1.45-2.15 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
